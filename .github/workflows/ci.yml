@@ -9,9 +9,22 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 0
+          fetch-depth: 1
+
+      - name: Fetch base for soll
+        run: |
+          git fetch --depth=$(( ${{ github.event.pull_request.commits }} + 1 )) origin
+          git fetch --depth=1 origin ${{ github.event.pull_request.base.sha }}
 
       - uses: oven-sh/setup-bun@v2
+
+      - name: Cache soll graph
+        uses: actions/cache@v4
+        with:
+          path: .git/soll
+          key: soll-graph-${{ runner.os }}-${{ github.event.pull_request.base.sha }}
+          restore-keys: |
+            soll-graph-${{ runner.os }}-
 
       - run: bun install
 
