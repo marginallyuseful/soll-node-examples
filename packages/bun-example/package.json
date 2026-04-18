@@ -1,0 +1,12 @@
+{
+  "name": "@soll-node-examples/bun-example",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@marginallyuseful/soll-bun": "latest",
+    "@marginallyuseful/soll-native": "latest",
+    "@soll-node-examples/app": "workspace:*",
+    "@types/bun": "latest"
+  }
+}

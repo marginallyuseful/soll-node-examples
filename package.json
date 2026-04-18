@@ -1,0 +1,8 @@
+{
+  "name": "soll-node-examples",
+  "private": true,
+  "workspaces": ["packages/*"],
+  "overrides": {
+    "@marginallyuseful/soll-native": "latest"
+  }
+}

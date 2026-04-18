@@ -1,0 +1,15 @@
+{
+  "name": "@soll-node-examples/jest-example",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@jest/globals": "^30.0.0",
+    "@marginallyuseful/soll-jest": "latest",
+    "@marginallyuseful/soll-native": "latest",
+    "@soll-node-examples/app": "workspace:*",
+    "@swc/core": "latest",
+    "@swc/jest": "latest",
+    "jest": "^30.0.0"
+  }
+}

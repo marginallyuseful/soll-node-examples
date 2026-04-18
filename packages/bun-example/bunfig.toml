@@ -1,0 +1,2 @@
+[test]
+preload = ["@marginallyuseful/soll-bun/preload"]
