@@ -4,8 +4,8 @@
   "private": true,
   "type": "module",
   "devDependencies": {
-    "@marginallyuseful/soll-bun": "latest",
-    "@marginallyuseful/soll-native": "latest",
+    "@marginallyuseful/soll-bun": "0.0.1-1ecf3247",
+    "@marginallyuseful/soll-native": "0.0.1-1ecf3247",
     "@soll-node-examples/app": "workspace:*",
     "@types/bun": "latest"
   }

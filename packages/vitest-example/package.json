@@ -4,8 +4,8 @@
   "private": true,
   "type": "module",
   "devDependencies": {
-    "@marginallyuseful/soll-native": "latest",
-    "@marginallyuseful/soll-vitest": "latest",
+    "@marginallyuseful/soll-native": "0.0.1-1ecf3247",
+    "@marginallyuseful/soll-vitest": "0.0.1-1ecf3247",
     "@soll-node-examples/app": "workspace:*",
     "vitest": "^3.0.0"
   }

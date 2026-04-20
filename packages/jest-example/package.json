@@ -5,8 +5,8 @@
   "type": "module",
   "devDependencies": {
     "@jest/globals": "^30.0.0",
-    "@marginallyuseful/soll-jest": "latest",
-    "@marginallyuseful/soll-native": "latest",
+    "@marginallyuseful/soll-jest": "0.0.1-1ecf3247",
+    "@marginallyuseful/soll-native": "0.0.1-1ecf3247",
     "@soll-node-examples/app": "workspace:*",
     "@swc/core": "latest",
     "@swc/jest": "latest",
